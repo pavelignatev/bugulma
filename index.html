@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>Бугульма и Татарстан: культура и традиции</title>
+<meta name="description" content="Бугульма и Татарстан: культура и традиции. Песня «Бугульма — ближе к небу» и её секреты.">
+<style>
+  :root{
+    --bg:#fbf6ec; --card:#fffdf8; --ink:#2b2118; --muted:#6b5a48;
+    --green:#1f6b45; --green-dark:#155233; --red:#a8322d; --gold:#c9962e; --line:#e6d8bf;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--bg);color:var(--ink);
+       font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif;
+       font-size:19px;line-height:1.5}
+  .wrap{max-width:560px;margin:0 auto;padding:0 16px 28px}
+  .ornament{height:14px;margin:0 -16px;
+    background:
+      linear-gradient(135deg, transparent 46%, var(--gold) 46% 54%, transparent 54%) 0 0/14px 14px,
+      linear-gradient(45deg, transparent 46%, var(--green) 46% 54%, transparent 54%) 7px 0/14px 14px,
+      linear-gradient(var(--red),var(--red)) 0 6px/100% 2px no-repeat;
+    opacity:.9}
+  header{padding-top:18px;text-align:center}
+  h1{font-size:30px;line-height:1.2;margin:0 0 14px;color:var(--green-dark);font-weight:800}
+  img{display:block;width:100%;height:auto;border-radius:14px}
+  .hero img{box-shadow:0 4px 14px rgba(60,40,10,.15)}
+  .slovo{margin:16px 4px 6px;font-size:19px;text-align:left}
+  .player{margin:20px 0 8px;text-align:center}
+  .play-btn{display:block;width:100%;border:0;border-radius:18px;padding:18px 16px;
+    font-size:26px;font-weight:800;color:#fff;background:linear-gradient(180deg,#268a57,var(--green-dark));
+    box-shadow:0 5px 0 #0f3d25, 0 8px 18px rgba(20,70,40,.25);cursor:pointer}
+  .play-btn:active{transform:translateY(3px);box-shadow:0 2px 0 #0f3d25}
+  .song-title{margin:12px 0 6px;color:var(--muted);font-size:17px}
+  audio{width:100%;margin-top:4px}
+  h2{font-size:26px;margin:30px 0 6px;color:var(--green-dark);text-align:center}
+  .hint{text-align:center;color:var(--muted);font-size:17px;margin:0 0 14px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;
+        margin:0 0 18px;box-shadow:0 2px 8px rgba(60,40,10,.07)}
+  .card img{border-radius:0}
+  .card .body{padding:14px 16px 16px;border-top:4px solid var(--gold)}
+  .card h3{margin:0 0 8px;font-size:21px;line-height:1.3;color:var(--red);font-style:italic;font-weight:700}
+  .card p{margin:0 0 8px}
+  .card p:last-child{margin-bottom:0}
+  .quote{border-left:3px solid var(--green);padding-left:10px;color:#3d3126}
+  .card.tall img{max-height:460px;object-fit:contain;background:#fff}
+  section.block{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;margin:22px 0 0}
+  section.block h2{margin-top:0}
+  section.block p{margin:0 0 8px}
+  .refrain{font-size:24px;font-weight:800;color:var(--green-dark);text-align:center;margin:10px 0 4px}
+  .small{font-size:17px;color:var(--muted);text-align:center}
+  .chakchak img{margin-bottom:12px}
+  footer.final{margin-top:26px;text-align:center}
+  footer.final .hello{font-size:28px;font-weight:800;color:var(--red);margin:0 0 2px}
+  footer.final .hello2{font-size:22px;font-weight:700;color:var(--green-dark);margin:0 0 14px}
+  .copy{margin-top:22px;text-align:center;font-size:15px;color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="ornament" aria-hidden="true"></div>
+
+  <!-- 1. Заголовок и слово Натальи -->
+  <header>
+    <h1>Бугульма и Татарстан: культура и&nbsp;традиции</h1>
+    <div class="hero"><img src="img/gorod.jpg" alt="Бугульма: вид на город, церковь и мечеть" width="1100" height="828"></div>
+    <p class="slovo">Здравствуйте! Я Наталья из Татарстана, работаю в Дирекции цифровой инфраструктуры в Бугульме. Привезла вам чак-чак — частичку Татарстана. На коробочках восемь картинок с нашими ремёслами и традициями: нажмите и узнаете. В Год единства народов России желаю всем нам дружбы и уважения. Рәхим итегез! (Добро пожаловать!)</p>
+  </header>
+
+  <!-- 2. Песня -->
+  <div class="player">
+    <button class="play-btn" id="playBtn" type="button">▶ Слушать песню</button>
+    <div class="song-title">«Бугульма — ближе к небу» · 4:47</div>
+    <audio id="song" controls preload="none" src="audio/bugulma-blizhe-k-nebu.mp3"></audio>
+    <!-- МЕСТО ДЛЯ КНОПКИ «Смотреть клип» (пока скрыто; включить, когда клип будет готов):
+    <p><a class="play-btn" href="ССЫЛКА_НА_КЛИП">▶ Смотреть клип</a></p>
+    -->
+  </div>
+
+  <!-- 3. Разгадки к песне -->
+  <h2>Кто это в песне?</h2>
+  <p class="hint">Строчки из песни — и кто за ними стоит</p>
+
+  <!-- Карточка: Гашек и Швейк -->
+  <article class="card" id="card-gasek">
+    <img src="img/shveyk_gasek.jpg" alt="Музей Ярослава Гашека в Бугульме и памятник Гашеку" loading="lazy">
+    <div class="body">
+      <h3>«Кто встречает у вокзала?<br>Бравый Швейк, не кто-нибудь!<br>Сочинитель этой книги<br>Здесь служил — такой вот путь!»</h3>
+      <p>Осенью 1918 года в Бугульме служил чешский писатель Ярослав Гашек — автор «Похождений бравого солдата Швейка». Позже он с юмором написал рассказ «Как я был комендантом города Бугульмы». Сегодня здесь единственный в России музей Гашека, открытый в 1966 году, а у вокзала стоит памятник Швейку.</p>
+    </div>
+  </article>
+
+  <!-- Карточка: Баталов -->
+  <article class="card" id="card-batalov">
+    <img src="img/batalov.jpg" alt="Бугульминский театр имени А. В. Баталова" loading="lazy">
+    <div class="body">
+      <h3>«Здесь мальчишкой вышел к залу<br>Тот, кто стал любим страной, —<br>Имя носит наша сцена,<br>Ставшая ему родной.»</h3>
+      <p>В войну мальчик Алёша Баталов жил в эвакуации в Бугульме и здесь впервые вышел на сцену в 14 лет. Свою первую зарплату он получил в Бугульминском театре зерном — как помощник рабочего сцены. С 2008 года театр носит его имя.</p>
+      <p class="quote">«Хоть и вырос я во дворе МХАТа, человеком театра стал именно в этом городе».</p>
+    </div>
+  </article>
+
+  <!-- Карточка: Рыжиков -->
+  <article class="card tall" id="card-ryzhikov">
+    <img src="img/ryzhikov.jpg" alt="Космонавт Сергей Рыжиков" loading="lazy">
+    <div class="body">
+      <h3>«А земляк наш даже к звёздам<br>Долетел — такая честь!»</h3>
+      <p>Космонавт Сергей Рыжиков родился в Бугульме в 1974 году. Три полёта, 603 дня в космосе. Герой России.</p>
+    </div>
+  </article>
+
+  <!-- Карточка: дом со шпилем -->
+  <article class="card" id="card-dom">
+    <img src="img/dom_hakimova.jpg" alt="Дом купца Хакимова с куполом и шпилем" loading="lazy">
+    <div class="body">
+      <h3>«Купол, шпиль над старым домом —<br>Там кино зажглось сперва.»</h3>
+      <p>Дом купца Хакимова с куполом и шпилем построен в начале XX века. В 1912 году здесь открылся первый в Бугульме кинематограф. Сейчас здесь центр татарской культуры.</p>
+    </div>
+  </article>
+
+  <!-- Карточка: паровоз и железная дорога -->
+  <article class="card" id="card-parovoz">
+    <img src="img/parovoz.jpg" alt="Паровоз-памятник серии Л у вокзала Бугульмы" loading="lazy">
+    <div class="body">
+      <h3>«Мы — дорога Куйбышева»</h3>
+      <p>Железная дорога пришла в Бугульму в 1911 году. У вокзала стоит паровоз-памятник серии Л — «Лебедянка», построенный на Коломенском заводе в 1951 году. Его установили 27 августа 2011 года к 100-летию станции, а восстановили работники депо.</p>
+    </div>
+  </article>
+
+  <!-- МЕСТО ДЛЯ КАРТОЧКИ О ВОЙНЕ «Как в войну, не зная сна, не смолкали поезда» — добавить позже, когда будет проверенный факт -->
+
+  <!-- Карточка: бальзам -->
+  <article class="card tall" id="card-balzam">
+    <img src="img/balzam.jpg" alt="Бальзам «Бугульма»" loading="lazy">
+    <div class="body">
+      <h3>«Знаменитый наш бальзам!»</h3>
+      <p>Бальзам «Бугульма» делают с 1998 года.</p>
+    </div>
+  </article>
+
+  <!-- Карточка: высота и Сокольская гора -->
+  <article class="card" id="card-vysota">
+    <img src="img/sokolskaya.jpg" alt="Вид с Сокольской горы на Бугульму летом" loading="lazy">
+    <div class="body">
+      <h3>«На Сокольской на горе я<br>Город вижу весь, как есть.»</h3>
+      <p>Бугульма — самый высокий город Татарстана: центр города лежит примерно на высоте 300 метров над уровнем моря, а центр Казани — примерно на 60 метрах. С Сокольской горы видно весь город.</p>
+    </div>
+  </article>
+
+  <!-- 4. Традиции -->
+  <section class="block" id="tradicii">
+    <h2>Традиции</h2>
+    <p>В Бугульме дружно живут татары, русские, чуваши, мордва и другие народы.</p>
+    <div class="refrain">«Эйдэ́! — Айда́!»</div>
+    <p class="small">«Пойдём!» — по-татарски и по-русски</p>
+    <!-- МЕСТО ДЛЯ ПРИГЛАШЕНИЯ НА НЕСКОЛЬКИХ ЯЗЫКАХ — проверяется, пока не вставлять -->
+    <!-- МЕСТО ДЛЯ ССЫЛКИ «Подробнее о традициях Татарстана» — проверяется, пока не вставлять -->
+  </section>
+
+  <!-- 5. Чак-чак -->
+  <section class="block chakchak" id="chakchak">
+    <h2>Чак-чак</h2>
+    <img src="img/chakchak.jpg" alt="Чак-чак" loading="lazy">
+    <p>Чак-чак из Татарстана — праздничная сладость из теста и мёда. Угощайтесь!</p>
+    <!-- МЕСТО ДЛЯ ССЫЛКИ НА РЕЦЕПТ ПРАЗДНИЧНОГО ЧАК-ЧАКА — проверяется, пока не вставлять -->
+  </section>
+
+  <!-- 6. Финал -->
+  <footer class="final">
+    <p class="hello">Рәхим итегез!</p>
+    <p class="hello2">Добро пожаловать!<br>Приезжайте в гости в Бугульму!</p>
+    <img src="img/final.jpg" alt="Зимняя Бугульма с мечетью" loading="lazy">
+  </footer>
+
+  <div class="ornament" aria-hidden="true" style="margin-top:22px"></div>
+  <p class="copy">Бугульма, Татарстан · 2026</p>
+</div>
+
+<script>
+(function(){
+  var a=document.getElementById('song'), b=document.getElementById('playBtn');
+  function upd(){ b.textContent = a.paused ? '▶ Слушать песню' : '❚❚ Пауза'; }
+  b.addEventListener('click', function(){
+    if(a.paused){ var p=a.play(); if(p && p.catch){ p.catch(function(){}); } }
+    else { a.pause(); }
+  });
+  a.addEventListener('play', upd); a.addEventListener('pause', upd); a.addEventListener('ended', function(){ upd(); });
+})();
+<\/script>
+</body>
+</html>
